@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Raid Receipt Forever
+## Notes: Personal consumable receipts and restock planning.
+## Notes-ruRU: Личный чек расходников и список пополнения.
+## Version: 1.0.0
+## SavedVariables: RaidReceiptForeverDB
+## OptionalDeps: Auctionator
+## IconTexture: Interface\Icons\INV_Scroll_03
+Locale.lua
+Ledger.lua
+Client.lua
+Window.lua
