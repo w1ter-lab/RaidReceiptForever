@@ -1,4 +1,4 @@
-# Raid Receipt Forever 1.0.0
+# Raid Receipt Forever 1.0
 
 A personal consumable receipt for World of Warcraft Forever (Interface 16001). No group installation, combat log, addon messages or automatic shopping.
 
